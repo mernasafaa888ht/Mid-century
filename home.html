@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Mid-Century Furniture Shop</title>
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="chatbot.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" target="_self" class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 19v-7a6 6 0 0 1 12 0v7" />
+            <path d="M4 15h16" />
+            <path d="M8 19v2" />
+            <path d="M16 19v2" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">Mid-Century</span>
+          <span class="brand-subtitle">FURNITURE SHOP</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="home.html" class="active">Home</a></li>
+        <li><a href="category.html" target="_self">Room Categories</a></li>
+        <li><a href="cart.html" target="_self">Cart</a></li>
+        <li><a href="returns.html" target="_self">Returns &amp; Shipping</a></li>
+        <li><a href="about.html" target="_self">About</a></li>
+        <li><a href="contact.html" target="_self">Contact</a></li>
+        <li><a href="chatbot.html" target="_self">Chatbot</a></li>
+        <li><a href="login.html" target="_self">Log in</a></li>
+      </ul>
+
+      <a href="cart.html" target="_self" class="btn-order-nav">
+        <span>Order Online</span>
+        <span class="cart-badge">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="home-hero">
+      <div class="home-hero-text">
+        <p class="eyebrow">Welcome home</p>
+        <h1 class="page-title">Furniture with a story.</h1>
+        <p class="home-lead">Mid-century chairs, warm walnut storage, playful lamps and restored antiques, chosen one piece at a time in Zagazig.</p>
+        <div class="home-buttons">
+          <a href="category.html" target="_blank" class="btn">Shop by room</a>
+          <a href="about.html" target="_blank" class="btn btn-outline">Our story</a>
+        </div>
+      </div>
+      <img class="home-hero-img" src="images/navy-armchair.jpg" alt="Navy wing armchair">
+    </section>
+
+    <section class="home-section">
+      <p class="eyebrow">Featured pieces</p>
+      <h2 class="section-title">This week's favourites</h2>
+      <div class="featured-grid" id="featuredGrid"></div>
+    </section>
+
+    <section class="home-section">
+      <p class="eyebrow">Shop by room</p>
+      <h2 class="section-title">Find your room</h2>
+      <div class="rooms-grid">
+        <a href="category.html" target="_blank" class="room-card">
+          <img src="images/chaise.jpg" alt="Living room">
+          <h3>Living Room</h3>
+          <span class="room-count" data-room="living"></span>
+        </a>
+        <a href="category.html" target="_blank" class="room-card">
+          <img src="images/cabinet.jpg" alt="Dining">
+          <h3>Dining</h3>
+          <span class="room-count" data-room="dining"></span>
+        </a>
+        <a href="category.html" target="_blank" class="room-card">
+          <img src="images/armoire.jpg" alt="Bedroom">
+          <h3>Bedroom</h3>
+          <span class="room-count" data-room="bedroom"></span>
+        </a>
+        <a href="category.html" target="_blank" class="room-card">
+          <img src="images/mushroom-lamp.jpg" alt="Decor">
+          <h3>Décor</h3>
+          <span class="room-count" data-room="decor"></span>
+        </a>
+        <a href="category.html" target="_blank" class="room-card">
+          <img src="images/gramophone.jpg" alt="Antiques">
+          <h3>Antiques</h3>
+          <span class="room-count" data-room="antiques"></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="text">
+      <p class="heed">Architectural warmth for lived-in rooms</p>
+      <p>Furniture selected for silhouette, comfort, and the rituals of home.</p>
+    </div>
+
+    <ul class="nav-links">
+      <li class="color-foot"><a href="home.html" target="_blank">Home</a></li>
+      <li class="color-foot"><a href="category.html" target="_blank">Room Categories</a></li>
+      <li class="color-foot"><a href="cart.html" target="_blank">Cart</a></li>
+      <li class="color-foot"><a href="returns.html" target="_blank">Returns &amp; Shipping</a></li>
+      <li class="color-foot"><a href="about.html" target="_blank">About</a></li>
+      <li class="color-foot"><a href="contact.html" target="_blank">Contact</a></li>
+    </ul>
+
+    <p><strong>Mid-Century Furniture Shop</strong> &mdash; Curated walnut, wool, leather, linen, and light.</p>
+  </footer>
+
+    <button class="chat-toggle" id="chatToggle" aria-label="Open chat">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 2 L17 9 H14 L19 15 H15 L20 20 H4 L9 15 H5 L10 9 H7 Z" />
+        <rect x="11" y="20" width="2" height="3" />
+      </svg>
+    </button>
+
+    <div class="chat-box" id="chatBox">
+      <div class="chat-header">
+        <span>Decor Assistant</span>
+        <button class="chat-close" id="chatClose" aria-label="Close chat">&times;</button>
+      </div>
+
+      <div class="chat-messages" id="chatMessages"></div>
+
+      <div class="chat-quick">
+        <button class="quick-btn">Shipping</button>
+        <button class="quick-btn">Returns</button>
+        <button class="quick-btn">Prices</button>
+      </div>
+
+      <form class="chat-form" id="chatForm">
+        <input type="text" id="chatInput" placeholder="Type a message..." autocomplete="off">
+        <button type="submit">Send</button>
+      </form>
+    </div>
+
+    <script src="products.js"></script>
+    <script src="home.js"></script>
+    <script src="chatbot.js"></script>
+</body>
+</html>
